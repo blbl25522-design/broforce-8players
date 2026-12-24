@@ -1,0 +1,10 @@
+{
+  "Id": "ArabicLocalization",
+  "DisplayName": "اللغة العربية (Arabic)",
+  "Author": "blbl25522-design",
+  "Version": "1.0.0",
+  "ManagerVersion": "0.23.0",
+  "AssemblyName": "ArabicLocalization.dll",
+  "EntryMethod": "ArabicLocalization.Main.Load",
+  "HomePage": "https://github.com/blbl25522-design/broforce-8players"
+}
