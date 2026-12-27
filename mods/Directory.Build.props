@@ -5,6 +5,8 @@
     <Nullable>disable</Nullable>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
     <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <DebugType>none</DebugType>
+    <Deterministic>true</Deterministic>
     <GameDir Condition="'$(GameDir)' == ''">D:\SteamLibrary\steamapps\common\Broforce</GameDir>
     <Managed>$(GameDir)\Broforce_beta_Data\Managed</Managed>
   </PropertyGroup>
